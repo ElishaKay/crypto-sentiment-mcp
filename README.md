@@ -14,6 +14,10 @@ An MCP server that delivers cryptocurrency sentiment analysis to AI agents, leve
 - **Social Dominance**: Measure the share of discussions an asset occupies in crypto media.
 - **Trending Words**: Identify the most popular terms trending in cryptocurrency discussions.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kukapay-crypto-sentiment-mcp).
+
 ## Tools
 
 | Tool Name               | Description                                                                                   | Parameters                                  |
